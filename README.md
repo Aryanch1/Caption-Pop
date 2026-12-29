@@ -7,3 +7,5 @@ Builds word-by-word animated caption plans: caption styles, highlight colour use
 Use the `/caption-pop` command followed by the details the skill needs, or say "Add captions that pop" or "Plan my animated captions".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
